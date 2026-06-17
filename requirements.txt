@@ -1,0 +1,7 @@
+django==4.2.7
+djangorestframework==3.14.0
+yt-dlp
+python-dotenv==1.0.0
+requests==2.31.0
+instaloader
+django-cors-headers==4.3.1
